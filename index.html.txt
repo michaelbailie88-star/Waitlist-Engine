@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>The Lazy Creator Waitlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Join The Lazy Creator Movement</h1>
+  <p>Get access to exclusive digital products & systems</p>
+
+  <input type="email" id="email" placeholder="Enter your email">
+  <button onclick="join()">Join Waitlist</button>
+
+  <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
